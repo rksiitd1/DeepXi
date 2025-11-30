@@ -9,3 +9,12 @@ examples/
 dist/
 build/
 *.egg-info
+
+# local example outputs
+test_report/
+smoke_report/
+
+# Ignore local generated reports
+ test_report/
+ smoke_report/
+
