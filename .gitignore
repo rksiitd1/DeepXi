@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+deepxi_report/
+examples/
+dist/
+build/
+*.egg-info
