@@ -7,13 +7,13 @@ README = (HERE / "README.md").read_text(encoding="utf-8")
 
 setup(
     name="deepxi",
-    version="0.1.0",
+    version="0.1.1",
     description="DeepXi — System & Storage Explorer: read-only disk analysis toolkit",
     long_description=README,
     long_description_content_type="text/markdown",
     author="Ratnesh Kumar Sharma",
-    author_email="your-email@example.com",
-    url="https://github.com/your-username/DeepXi",
+    author_email="rksiitd123@gmail.com",
+    url="https://github.com/rksiitd1/DeepXi",
     license="MIT",
     packages=find_packages(exclude=("tests", "examples")),
     python_requires=">=3.9",
