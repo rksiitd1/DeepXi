@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "deepxi"
-version = "0.1.0"
+version = "0.1.1"
 description = "DeepXi — System & Storage Explorer: read-only disk analysis toolkit"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
-  { name = "Ratnesh Kumar Sharma", email = "your-email@example.com" }
+  { name = "Ratnesh Kumar Sharma", email = "rksiitd123@gmail.com" }
 ]
 keywords = ["disk", "storage", "analysis", "treemap", "deepxi"]
 classifiers = [
@@ -30,6 +30,10 @@ dependencies = [
   "xxhash>=3.0",
   "humanfriendly>=10.0"
 ]
+
+[project.urls]
+"Homepage" = "https://github.com/rksiitd1/DeepXi"
+"Source" = "https://github.com/rksiitd1/DeepXi"
 
 [tool.setuptools.packages.find]
 where = ["."]
